@@ -12,4 +12,4 @@
 
 ### [Week 3 Supplement - Sound Toy Example Breakdown](https://drive.google.com/file/d/1jrYWIRWsruhGu2_QFCgsma4t1F3aNTip/view?usp=sharing)
 
-### [Week 3 Supplement - Synthesizer Examples]() -- in progress
+### [Week 3 Supplement - Synthesizer Breakdown](https://drive.google.com/file/d/1-E-anAxk9i0q5T4Xauc38jicUJbrMlLU/view?usp=sharing)
