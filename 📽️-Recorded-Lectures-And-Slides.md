@@ -13,3 +13,5 @@
 ### [Week 3 Supplement - Sound Toy Example Breakdown](https://drive.google.com/file/d/1jrYWIRWsruhGu2_QFCgsma4t1F3aNTip/view?usp=sharing)
 
 ### [Week 3 Supplement - Synthesizer Breakdown](https://drive.google.com/file/d/1-E-anAxk9i0q5T4Xauc38jicUJbrMlLU/view?usp=sharing)
+
+### [Week 9 Zoom Recording - Visualizing Audio 1](https://nyu.zoom.us/rec/share/lruSLRc1dUkrp3LWtsgdn_3-8ydswt6KZOJO6NRd57fTrh_abajzQBnEK7wePXx-.h2bcy8FwXNq56DqR?startTime=1648501970000)
